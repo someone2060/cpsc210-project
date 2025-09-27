@@ -1,0 +1,177 @@
+[
+    {
+        "name": "BIOL",
+        "id": 112,
+        "credits": 3
+    },
+    {
+        "name": "BIOL",
+        "id": 121,
+        "credits": 3
+    },
+    {
+        "name": "BIOL",
+        "id": 140,
+        "credits": 2
+    },
+    {
+        "name": "BIOL",
+        "id": 180,
+        "credits": 2
+    },
+    {
+        "name": "CHEM",
+        "id": 111,
+        "credits": 4
+    },
+    {
+        "name": "CHEM",
+        "id": 121,
+        "credits": 4
+    },
+    {
+        "name": "CHEM",
+        "id": 123,
+        "credits": 4
+    },
+    {
+        "name": "CHEM",
+        "id": 141,
+        "credits": 4
+    },
+    {
+        "name": "CPSC",
+        "id": 107,
+        "credits": 3
+    },
+    {
+        "name": "CPSC",
+        "id": 110,
+        "credits": 4
+    },
+    {
+        "name": "DSCI",
+        "id": 100,
+        "credits": 3
+    },
+    {
+        "name": "GEOS",
+        "id": 102,
+        "credits": 3
+    },
+    {
+        "name": "GEOS",
+        "id": 103,
+        "credits": 3
+    },
+    {
+        "name": "MATH",
+        "id": 100,
+        "credits": 3
+    },
+    {
+        "name": "MATH",
+        "id": 101,
+        "credits": 3
+    },
+    {
+        "name": "MATH",
+        "id": 110,
+        "credits": 6
+    },
+    {
+        "name": "MATH",
+        "id": 120,
+        "credits": 4
+    },
+    {
+        "name": "MATH",
+        "id": 121,
+        "credits": 4
+    },
+    {
+        "name": "MATH",
+        "id": 180,
+        "credits": 4
+    },
+    {
+        "name": "MATH",
+        "id": 184,
+        "credits": 4
+    },
+    {
+        "name": "PHYS",
+        "id": 100,
+        "credits": 3
+    },
+    {
+        "name": "PHYS",
+        "id": 101,
+        "credits": 3
+    },
+    {
+        "name": "PHYS",
+        "id": 102,
+        "credits": 3
+    },
+    {
+        "name": "PHYS",
+        "id": 106,
+        "credits": 3
+    },
+    {
+        "name": "PHYS",
+        "id": 107,
+        "credits": 3
+    },
+    {
+        "name": "PHYS",
+        "id": 108,
+        "credits": 3
+    },
+    {
+        "name": "PHYS",
+        "id": 117,
+        "credits": 3
+    },
+    {
+        "name": "PHYS",
+        "id": 118,
+        "credits": 3
+    },
+    {
+        "name": "PHYS",
+        "id": 119,
+        "credits": 1
+    },
+    {
+        "name": "PHYS",
+        "id": 131,
+        "credits": 3
+    },
+    {
+        "name": "PHYS",
+        "id": 153,
+        "credits": 6
+    },
+    {
+        "name": "PHYS",
+        "id": 157,
+        "credits": 3
+    },
+    {
+        "name": "PHYS",
+        "id": 158,
+        "credits": 3
+    },
+    {
+        "name": "PHYS",
+        "id": 159,
+        "credits": 1
+    },
+    {
+        "name": "PHYS",
+        "id": 170,
+        "credits": 3
+    }
+]

@@ -1,0 +1,22 @@
+[
+    {
+        "credits": 3,
+        "name": "CPSC",
+        "id": 107
+    },
+    {
+        "credits": 4,
+        "name": "CPSC",
+        "id": 110
+    },
+    {
+        "credits": 3,
+        "name": "MATH",
+        "id": 101
+    },
+    {
+        "credits": 3,
+        "name": "PHYS",
+        "id": 118
+    }
+]

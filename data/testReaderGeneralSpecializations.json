@@ -1,0 +1,83 @@
+[
+    {
+        "name": "Computer Science",
+        "abbreviation": "CPSC",
+        "courseRequirement": {
+            "connective": "OR",
+            "courses": [
+                {
+                    "name": "CPSC",
+                    "id": 107
+                },
+                {
+                    "name": "CPSC",
+                    "id": 110
+                }
+            ],
+            "courseRequirements": []
+        }
+    },
+    {
+        "name": "Physics",
+        "abbreviation": "PHYS",
+        "courseRequirement": {
+            "connective": "AND",
+            "courses": [],
+            "courseRequirements": [
+                {
+                    "connective": "OR",
+                    "courses": [
+                        {
+                            "name": "MATH",
+                            "id": 101
+                        },
+                        {
+                            "name": "MATH",
+                            "id": 121
+                        }
+                    ],
+                    "courseRequirements": []
+                },
+                {
+                    "connective": "OR",
+                    "courses": [
+                        {
+                            "name": "PHYS",
+                            "id": 108
+                        }
+                    ],
+                    "courseRequirements": [
+                        {
+                            "connective": "AND",
+                            "courses": [
+                                {
+                                    "name": "PHYS",
+                                    "id": 118
+                                },
+                                {
+                                    "name": "PHYS",
+                                    "id": 119
+                                }
+                            ],
+                            "courseRequirements": []
+                        },
+                        {
+                            "connective": "AND",
+                            "courses": [
+                                {
+                                    "name": "PHYS",
+                                    "id": 158
+                                },
+                                {
+                                    "name": "PHYS",
+                                    "id": 159
+                                }
+                            ],
+                            "courseRequirements": []
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+]

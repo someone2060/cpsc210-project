@@ -1,0 +1,1414 @@
+[
+    {
+        "name": "Computer Science",
+        "abbreviation": "CPSC",
+        "courseRequirement": {
+            "connective": "OR",
+            "courses": [
+                {
+                    "name": "CPSC",
+                    "id": 107
+                },
+                {
+                    "name": "CPSC",
+                    "id": 110
+                }
+            ],
+            "courseRequirements": []
+        }
+    },
+    {
+        "name": "Mathematics",
+        "abbreviation": "MATH",
+        "courseRequirement": {
+            "connective": "OR",
+            "courses": [
+                {
+                    "name": "MATH",
+                    "id": 101
+                },
+                {
+                    "name": "MATH",
+                    "id": 121
+                }
+            ],
+            "courseRequirements": []
+        }
+    },
+    {
+        "name": "Physics",
+        "abbreviation": "PHYS",
+        "courseRequirement": {
+            "connective": "AND",
+            "courses": [],
+            "courseRequirements": [
+                {
+                    "connective": "OR",
+                    "courses": [
+                        {
+                            "name": "MATH",
+                            "id": 101
+                        },
+                        {
+                            "name": "MATH",
+                            "id": 121
+                        }
+                    ],
+                    "courseRequirements": []
+                },
+                {
+                    "connective": "OR",
+                    "courses": [
+                        {
+                            "name": "PHYS",
+                            "id": 108
+                        }
+                    ],
+                    "courseRequirements": [
+                        {
+                            "connective": "AND",
+                            "courses": [
+                                {
+                                    "name": "PHYS",
+                                    "id": 118
+                                },
+                                {
+                                    "name": "PHYS",
+                                    "id": 119
+                                }
+                            ],
+                            "courseRequirements": []
+                        },
+                        {
+                            "connective": "AND",
+                            "courses": [
+                                {
+                                    "name": "PHYS",
+                                    "id": 158
+                                },
+                                {
+                                    "name": "PHYS",
+                                    "id": 159
+                                }
+                            ],
+                            "courseRequirements": []
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "Astronomy",
+        "abbreviation": "ASTR",
+        "courseRequirement": {
+            "connective": "AND",
+            "courses": [],
+            "courseRequirements": [
+                {
+                    "connective": "OR",
+                    "courses": [
+                        {
+                            "name": "MATH",
+                            "id": 101
+                        },
+                        {
+                            "name": "MATH",
+                            "id": 121
+                        }
+                    ],
+                    "courseRequirements": []
+                },
+                {
+                    "connective": "OR",
+                    "courses": [
+                        {
+                            "name": "PHYS",
+                            "id": 108
+                        }
+                    ],
+                    "courseRequirements": [
+                        {
+                            "connective": "AND",
+                            "courses": [
+                                {
+                                    "name": "PHYS",
+                                    "id": 118
+                                },
+                                {
+                                    "name": "PHYS",
+                                    "id": 119
+                                }
+                            ],
+                            "courseRequirements": []
+                        },
+                        {
+                            "connective": "AND",
+                            "courses": [
+                                {
+                                    "name": "PHYS",
+                                    "id": 158
+                                },
+                                {
+                                    "name": "PHYS",
+                                    "id": 159
+                                }
+                            ],
+                            "courseRequirements": []
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "Atmospheric Science",
+        "abbreviation": "ATSC",
+        "courseRequirement": {
+            "connective": "AND",
+            "courses": [],
+            "courseRequirements": [
+                {
+                    "connective": "OR",
+                    "courses": [
+                        {
+                            "name": "MATH",
+                            "id": 101
+                        },
+                        {
+                            "name": "MATH",
+                            "id": 121
+                        }
+                    ],
+                    "courseRequirements": []
+                },
+                {
+                    "connective": "OR",
+                    "courses": [
+                        {
+                            "name": "PHYS",
+                            "id": 108
+                        }
+                    ],
+                    "courseRequirements": [
+                        {
+                            "connective": "AND",
+                            "courses": [
+                                {
+                                    "name": "PHYS",
+                                    "id": 118
+                                },
+                                {
+                                    "name": "PHYS",
+                                    "id": 119
+                                }
+                            ],
+                            "courseRequirements": []
+                        },
+                        {
+                            "connective": "AND",
+                            "courses": [
+                                {
+                                    "name": "PHYS",
+                                    "id": 158
+                                },
+                                {
+                                    "name": "PHYS",
+                                    "id": 159
+                                }
+                            ],
+                            "courseRequirements": []
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "Biochemistry",
+        "abbreviation": "BIOC",
+        "courseRequirement": {
+            "connective": "AND",
+            "courses": [],
+            "courseRequirements": [
+                {
+                    "connective": "OR",
+                    "courses": [
+                        {
+                            "name": "CHEM",
+                            "id": 111
+                        },
+                        {
+                            "name": "CHEM",
+                            "id": 121
+                        }
+                    ],
+                    "courseRequirements": [
+                        {
+                            "connective": "AND",
+                            "courses": [
+                                {
+                                    "name": "CHEM",
+                                    "id": 141
+                                },
+                                {
+                                    "name": "CHEM",
+                                    "id": 123
+                                }
+                            ],
+                            "courseRequirements": []
+                        }
+                    ]
+                },
+                {
+                    "connective": "OR",
+                    "courses": [
+                        {
+                            "name": "BIOL",
+                            "id": 112
+                        },
+                        {
+                            "name": "BIOL",
+                            "id": 121
+                        }
+                    ],
+                    "courseRequirements": []
+                },
+                {
+                    "connective": "OR",
+                    "courses": [
+                        {
+                            "name": "MATH",
+                            "id": 100
+                        },
+                        {
+                            "name": "MATH",
+                            "id": 110
+                        }
+                    ],
+                    "courseRequirements": []
+                }
+            ]
+        }
+    },
+    {
+        "name": "Biology",
+        "abbreviation": "BIOL",
+        "courseRequirement": {
+            "connective": "AND",
+            "courses": [],
+            "courseRequirements": [
+                {
+                    "connective": "OR",
+                    "courses": [
+                        {
+                            "name": "CHEM",
+                            "id": 111
+                        },
+                        {
+                            "name": "CHEM",
+                            "id": 121
+                        }
+                    ],
+                    "courseRequirements": [
+                        {
+                            "connective": "AND",
+                            "courses": [
+                                {
+                                    "name": "CHEM",
+                                    "id": 141
+                                },
+                                {
+                                    "name": "CHEM",
+                                    "id": 123
+                                }
+                            ],
+                            "courseRequirements": []
+                        }
+                    ]
+                },
+                {
+                    "connective": "AND",
+                    "courses": [],
+                    "courseRequirements": [
+                        {
+                            "connective": "OR",
+                            "courses": [
+                                {
+                                    "name": "BIOL",
+                                    "id": 140
+                                },
+                                {
+                                    "name": "BIOL",
+                                    "id": 180
+                                }
+                            ],
+                            "courseRequirements": []
+                        },
+                        {
+                            "connective": "OR",
+                            "courses": [
+                                {
+                                    "name": "BIOL",
+                                    "id": 112
+                                },
+                                {
+                                    "name": "BIOL",
+                                    "id": 121
+                                }
+                            ],
+                            "courseRequirements": []
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "Cellular, Anatomical and Physiological Sciences",
+        "abbreviation": "CAPS",
+        "courseRequirement": {
+            "connective": "AND",
+            "courses": [
+                {
+                    "name": "BIOL",
+                    "id": 112
+                }
+            ],
+            "courseRequirements": [
+                {
+                    "connective": "OR",
+                    "courses": [
+                        {
+                            "name": "CHEM",
+                            "id": 111
+                        },
+                        {
+                            "name": "CHEM",
+                            "id": 121
+                        }
+                    ],
+                    "courseRequirements": [
+                        {
+                            "connective": "AND",
+                            "courses": [
+                                {
+                                    "name": "CHEM",
+                                    "id": 141
+                                },
+                                {
+                                    "name": "CHEM",
+                                    "id": 123
+                                }
+                            ],
+                            "courseRequirements": []
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "Chemistry",
+        "abbreviation": "CHEM",
+        "courseRequirement": {
+            "connective": "AND",
+            "courses": [],
+            "courseRequirements": [
+                {
+                    "connective": "OR",
+                    "courses": [
+                        {
+                            "name": "CHEM",
+                            "id": 111
+                        },
+                        {
+                            "name": "CHEM",
+                            "id": 121
+                        }
+                    ],
+                    "courseRequirements": [
+                        {
+                            "connective": "AND",
+                            "courses": [
+                                {
+                                    "name": "CHEM",
+                                    "id": 141
+                                },
+                                {
+                                    "name": "CHEM",
+                                    "id": 123
+                                }
+                            ],
+                            "courseRequirements": []
+                        }
+                    ]
+                },
+                {
+                    "connective": "OR",
+                    "courses": [
+                        {
+                            "name": "MATH",
+                            "id": 101
+                        },
+                        {
+                            "name": "MATH",
+                            "id": 121
+                        }
+                    ],
+                    "courseRequirements": []
+                }
+            ]
+        }
+    },
+    {
+        "name": "Major Cognitive Systems: Computational Intelligence and Design",
+        "abbreviation": "Computational Intelligence and Design",
+        "courseRequirement": {
+            "connective": "OR",
+            "courses": [
+                {
+                    "name": "CPSC",
+                    "id": 107
+                },
+                {
+                    "name": "CPSC",
+                    "id": 110
+                }
+            ],
+            "courseRequirements": []
+        }
+    },
+    {
+        "name": "Data Science",
+        "abbreviation": "Data Science",
+        "courseRequirement": {
+            "connective": "AND",
+            "courses": [
+                {
+                    "name": "DSCI",
+                    "id": 100
+                }
+            ],
+            "courseRequirements": [
+                {
+                    "connective": "OR",
+                    "courses": [
+                        {
+                            "name": "MATH",
+                            "id": 100
+                        },
+                        {
+                            "name": "MATH",
+                            "id": 110
+                        },
+                        {
+                            "name": "MATH",
+                            "id": 120
+                        }
+                    ],
+                    "courseRequirements": []
+                }
+            ]
+        }
+    },
+    {
+        "name": "Geographical Sciences",
+        "abbreviation": "GEOS",
+        "courseRequirement": {
+            "connective": "OR",
+            "courses": [
+                {
+                    "name": "BIOL",
+                    "id": 121
+                },
+                {
+                    "name": "GEOS",
+                    "id": 103
+                }
+            ],
+            "courseRequirements": [
+                {
+                    "connective": "AND",
+                    "courses": [
+                        {
+                            "name": "GEOS",
+                            "id": 102
+                        }
+                    ],
+                    "courseRequirements": [
+                        {
+                            "connective": "OR",
+                            "courses": [
+                                {
+                                    "name": "PHYS",
+                                    "id": 131
+                                },
+                                {
+                                    "name": "PHYS",
+                                    "id": 106
+                                },
+                                {
+                                    "name": "PHYS",
+                                    "id": 117
+                                },
+                                {
+                                    "name": "PHYS",
+                                    "id": 107
+                                }
+                            ],
+                            "courseRequirements": []
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "Geophysics",
+        "abbreviation": "Geophysics",
+        "courseRequirement": {
+            "connective": "AND",
+            "courses": [],
+            "courseRequirements": [
+                {
+                    "connective": "OR",
+                    "courses": [
+                        {
+                            "name": "MATH",
+                            "id": 101
+                        },
+                        {
+                            "name": "MATH",
+                            "id": 121
+                        }
+                    ],
+                    "courseRequirements": []
+                },
+                {
+                    "connective": "OR",
+                    "courses": [
+                        {
+                            "name": "PHYS",
+                            "id": 100
+                        },
+                        {
+                            "name": "PHYS",
+                            "id": 101
+                        },
+                        {
+                            "name": "PHYS",
+                            "id": 102
+                        },
+                        {
+                            "name": "PHYS",
+                            "id": 106
+                        },
+                        {
+                            "name": "PHYS",
+                            "id": 107
+                        },
+                        {
+                            "name": "PHYS",
+                            "id": 108
+                        },
+                        {
+                            "name": "PHYS",
+                            "id": 117
+                        },
+                        {
+                            "name": "PHYS",
+                            "id": 118
+                        },
+                        {
+                            "name": "PHYS",
+                            "id": 131
+                        },
+                        {
+                            "name": "PHYS",
+                            "id": 153
+                        },
+                        {
+                            "name": "PHYS",
+                            "id": 158
+                        },
+                        {
+                            "name": "PHYS",
+                            "id": 170
+                        }
+                    ],
+                    "courseRequirements": []
+                }
+            ]
+        }
+    },
+    {
+        "name": "Mathematical Sciences",
+        "abbreviation": "MASC",
+        "courseRequirement": {
+            "connective": "AND",
+            "courses": [],
+            "courseRequirements": [
+                {
+                    "connective": "OR",
+                    "courses": [
+                        {
+                            "name": "CPSC",
+                            "id": 107
+                        },
+                        {
+                            "name": "CPSC",
+                            "id": 110
+                        }
+                    ],
+                    "courseRequirements": []
+                },
+                {
+                    "connective": "OR",
+                    "courses": [
+                        {
+                            "name": "MATH",
+                            "id": 101
+                        },
+                        {
+                            "name": "MATH",
+                            "id": 121
+                        }
+                    ],
+                    "courseRequirements": []
+                }
+            ]
+        }
+    },
+    {
+        "name": "Microbiology and Immunology",
+        "abbreviation": "Microbiology and Immunology",
+        "courseRequirement": {
+            "connective": "AND",
+            "courses": [
+                {
+                    "name": "BIOL",
+                    "id": 112
+                }
+            ],
+            "courseRequirements": [
+                {
+                    "connective": "OR",
+                    "courses": [
+                        {
+                            "name": "CHEM",
+                            "id": 111
+                        },
+                        {
+                            "name": "CHEM",
+                            "id": 121
+                        }
+                    ],
+                    "courseRequirements": [
+                        {
+                            "connective": "AND",
+                            "courses": [
+                                {
+                                    "name": "CHEM",
+                                    "id": 141
+                                },
+                                {
+                                    "name": "CHEM",
+                                    "id": 123
+                                }
+                            ],
+                            "courseRequirements": []
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "Neuroscience",
+        "abbreviation": "NSCI",
+        "courseRequirement": {
+            "connective": "AND",
+            "courses": [
+                {
+                    "name": "BIOL",
+                    "id": 112
+                }
+            ],
+            "courseRequirements": [
+                {
+                    "connective": "OR",
+                    "courses": [
+                        {
+                            "name": "CHEM",
+                            "id": 111
+                        },
+                        {
+                            "name": "CHEM",
+                            "id": 121
+                        }
+                    ],
+                    "courseRequirements": [
+                        {
+                            "connective": "AND",
+                            "courses": [
+                                {
+                                    "name": "CHEM",
+                                    "id": 141
+                                },
+                                {
+                                    "name": "CHEM",
+                                    "id": 123
+                                }
+                            ],
+                            "courseRequirements": []
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "Pharmacology",
+        "abbreviation": "PCTH",
+        "courseRequirement": {
+            "connective": "AND",
+            "courses": [
+                {
+                    "name": "BIOL",
+                    "id": 112
+                }
+            ],
+            "courseRequirements": [
+                {
+                    "connective": "OR",
+                    "courses": [
+                        {
+                            "name": "CHEM",
+                            "id": 111
+                        },
+                        {
+                            "name": "CHEM",
+                            "id": 121
+                        }
+                    ],
+                    "courseRequirements": [
+                        {
+                            "connective": "AND",
+                            "courses": [
+                                {
+                                    "name": "CHEM",
+                                    "id": 141
+                                },
+                                {
+                                    "name": "CHEM",
+                                    "id": 123
+                                }
+                            ],
+                            "courseRequirements": []
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "Statistics",
+        "abbreviation": "STAT",
+        "courseRequirement": {
+            "connective": "AND",
+            "courses": [
+                {
+                    "name": "DSCI",
+                    "id": 100
+                }
+            ],
+            "courseRequirements": [
+                {
+                    "connective": "OR",
+                    "courses": [
+                        {
+                            "name": "MATH",
+                            "id": 101
+                        },
+                        {
+                            "name": "MATH",
+                            "id": 121
+                        }
+                    ],
+                    "courseRequirements": []
+                }
+            ]
+        }
+    },
+    {
+        "name": "Chemical Biology",
+        "abbreviation": "CHEM, BIOL",
+        "courseRequirement": {
+            "connective": "AND",
+            "courses": [],
+            "courseRequirements": [
+                {
+                    "connective": "OR",
+                    "courses": [
+                        {
+                            "name": "CHEM",
+                            "id": 111
+                        },
+                        {
+                            "name": "CHEM",
+                            "id": 121
+                        }
+                    ],
+                    "courseRequirements": [
+                        {
+                            "connective": "AND",
+                            "courses": [
+                                {
+                                    "name": "CHEM",
+                                    "id": 141
+                                },
+                                {
+                                    "name": "CHEM",
+                                    "id": 123
+                                }
+                            ],
+                            "courseRequirements": []
+                        }
+                    ]
+                },
+                {
+                    "connective": "OR",
+                    "courses": [
+                        {
+                            "name": "BIOL",
+                            "id": 112
+                        },
+                        {
+                            "name": "BIOL",
+                            "id": 121
+                        }
+                    ],
+                    "courseRequirements": []
+                },
+                {
+                    "connective": "OR",
+                    "courses": [
+                        {
+                            "name": "MATH",
+                            "id": 100
+                        },
+                        {
+                            "name": "MATH",
+                            "id": 110
+                        },
+                        {
+                            "name": "MATH",
+                            "id": 120
+                        },
+                        {
+                            "name": "MATH",
+                            "id": 180
+                        },
+                        {
+                            "name": "MATH",
+                            "id": 184
+                        }
+                    ],
+                    "courseRequirements": []
+                }
+            ]
+        }
+    },
+    {
+        "name": "Computer Science and Biology",
+        "abbreviation": "CPSC, BIOL",
+        "courseRequirement": {
+            "connective": "AND",
+            "courses": [],
+            "courseRequirements": [
+                {
+                    "connective": "OR",
+                    "courses": [
+                        {
+                            "name": "CHEM",
+                            "id": 111
+                        },
+                        {
+                            "name": "CHEM",
+                            "id": 121
+                        }
+                    ],
+                    "courseRequirements": [
+                        {
+                            "connective": "AND",
+                            "courses": [
+                                {
+                                    "name": "CHEM",
+                                    "id": 141
+                                },
+                                {
+                                    "name": "CHEM",
+                                    "id": 123
+                                }
+                            ],
+                            "courseRequirements": []
+                        }
+                    ]
+                },
+                {
+                    "connective": "OR",
+                    "courses": [
+                        {
+                            "name": "CPSC",
+                            "id": 107
+                        },
+                        {
+                            "name": "CPSC",
+                            "id": 110
+                        }
+                    ],
+                    "courseRequirements": []
+                },
+                {
+                    "connective": "OR",
+                    "courses": [
+                        {
+                            "name": "BIOL",
+                            "id": 112
+                        },
+                        {
+                            "name": "BIOL",
+                            "id": 121
+                        }
+                    ],
+                    "courseRequirements": []
+                }
+            ]
+        }
+    },
+    {
+        "name": "Computer Science and Mathematics",
+        "abbreviation": "CPSC, MATH",
+        "courseRequirement": {
+            "connective": "AND",
+            "courses": [],
+            "courseRequirements": [
+                {
+                    "connective": "OR",
+                    "courses": [
+                        {
+                            "name": "CPSC",
+                            "id": 107
+                        },
+                        {
+                            "name": "CPSC",
+                            "id": 110
+                        }
+                    ],
+                    "courseRequirements": []
+                },
+                {
+                    "connective": "OR",
+                    "courses": [
+                        {
+                            "name": "MATH",
+                            "id": 101
+                        },
+                        {
+                            "name": "MATH",
+                            "id": 121
+                        }
+                    ],
+                    "courseRequirements": []
+                }
+            ]
+        }
+    },
+    {
+        "name": "Computer Science and Microbiology and Immunology",
+        "abbreviation": "CPSC, Microbiology and Immunology",
+        "courseRequirement": {
+            "connective": "AND",
+            "courses": [
+                {
+                    "name": "BIOL",
+                    "id": 112
+                }
+            ],
+            "courseRequirements": [
+                {
+                    "connective": "OR",
+                    "courses": [
+                        {
+                            "name": "CHEM",
+                            "id": 111
+                        },
+                        {
+                            "name": "CHEM",
+                            "id": 121
+                        }
+                    ],
+                    "courseRequirements": [
+                        {
+                            "connective": "AND",
+                            "courses": [
+                                {
+                                    "name": "CHEM",
+                                    "id": 141
+                                },
+                                {
+                                    "name": "CHEM",
+                                    "id": 123
+                                }
+                            ],
+                            "courseRequirements": []
+                        }
+                    ]
+                },
+                {
+                    "connective": "OR",
+                    "courses": [
+                        {
+                            "name": "CPSC",
+                            "id": 107
+                        },
+                        {
+                            "name": "CPSC",
+                            "id": 110
+                        }
+                    ],
+                    "courseRequirements": []
+                }
+            ]
+        }
+    },
+    {
+        "name": "Computer Science and Physics",
+        "abbreviation": "CPSC, PHYS",
+        "courseRequirement": {
+            "connective": "AND",
+            "courses": [],
+            "courseRequirements": [
+                {
+                    "connective": "OR",
+                    "courses": [
+                        {
+                            "name": "CPSC",
+                            "id": 107
+                        },
+                        {
+                            "name": "CPSC",
+                            "id": 110
+                        }
+                    ],
+                    "courseRequirements": []
+                },
+                {
+                    "connective": "OR",
+                    "courses": [
+                        {
+                            "name": "MATH",
+                            "id": 101
+                        },
+                        {
+                            "name": "MATH",
+                            "id": 121
+                        }
+                    ],
+                    "courseRequirements": []
+                },
+                {
+                    "connective": "OR",
+                    "courses": [
+                        {
+                            "name": "PHYS",
+                            "id": 108
+                        }
+                    ],
+                    "courseRequirements": [
+                        {
+                            "connective": "AND",
+                            "courses": [
+                                {
+                                    "name": "PHYS",
+                                    "id": 118
+                                },
+                                {
+                                    "name": "PHYS",
+                                    "id": 119
+                                }
+                            ],
+                            "courseRequirements": []
+                        },
+                        {
+                            "connective": "AND",
+                            "courses": [
+                                {
+                                    "name": "PHYS",
+                                    "id": 158
+                                },
+                                {
+                                    "name": "PHYS",
+                                    "id": 159
+                                }
+                            ],
+                            "courseRequirements": []
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "Computer Science and Statistics",
+        "abbreviation": "CPSC, STAT",
+        "courseRequirement": {
+            "connective": "AND",
+            "courses": [],
+            "courseRequirements": [
+                {
+                    "connective": "OR",
+                    "courses": [
+                        {
+                            "name": "CPSC",
+                            "id": 107
+                        },
+                        {
+                            "name": "CPSC",
+                            "id": 110
+                        }
+                    ],
+                    "courseRequirements": []
+                },
+                {
+                    "connective": "OR",
+                    "courses": [
+                        {
+                            "name": "MATH",
+                            "id": 101
+                        },
+                        {
+                            "name": "MATH",
+                            "id": 121
+                        }
+                    ],
+                    "courseRequirements": []
+                }
+            ]
+        }
+    },
+    {
+        "name": "Microbiology and Oceanography",
+        "abbreviation": "Microbiology and Oceanography",
+        "courseRequirement": {
+            "connective": "AND",
+            "courses": [
+                {
+                    "name": "BIOL",
+                    "id": 112
+                }
+            ],
+            "courseRequirements": [
+                {
+                    "connective": "OR",
+                    "courses": [
+                        {
+                            "name": "CHEM",
+                            "id": 111
+                        },
+                        {
+                            "name": "CHEM",
+                            "id": 121
+                        }
+                    ],
+                    "courseRequirements": [
+                        {
+                            "connective": "AND",
+                            "courses": [
+                                {
+                                    "name": "CHEM",
+                                    "id": 141
+                                },
+                                {
+                                    "name": "CHEM",
+                                    "id": 123
+                                }
+                            ],
+                            "courseRequirements": []
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "name": "Oceanography and Biology",
+        "abbreviation": "Oceanography and Biology",
+        "courseRequirement": {
+            "connective": "AND",
+            "courses": [],
+            "courseRequirements": [
+                {
+                    "connective": "OR",
+                    "courses": [
+                        {
+                            "name": "CHEM",
+                            "id": 111
+                        },
+                        {
+                            "name": "CHEM",
+                            "id": 121
+                        }
+                    ],
+                    "courseRequirements": [
+                        {
+                            "connective": "AND",
+                            "courses": [
+                                {
+                                    "name": "CHEM",
+                                    "id": 141
+                                },
+                                {
+                                    "name": "CHEM",
+                                    "id": 123
+                                }
+                            ],
+                            "courseRequirements": []
+                        }
+                    ]
+                },
+                {
+                    "connective": "OR",
+                    "courses": [
+                        {
+                            "name": "BIOL",
+                            "id": 112
+                        },
+                        {
+                            "name": "BIOL",
+                            "id": 121
+                        }
+                    ],
+                    "courseRequirements": []
+                }
+            ]
+        }
+    },
+    {
+        "name": "Oceanography and Chemistry",
+        "abbreviation": "Oceanography and Chemistry",
+        "courseRequirement": {
+            "connective": "AND",
+            "courses": [],
+            "courseRequirements": [
+                {
+                    "connective": "OR",
+                    "courses": [
+                        {
+                            "name": "CHEM",
+                            "id": 111
+                        },
+                        {
+                            "name": "CHEM",
+                            "id": 121
+                        }
+                    ],
+                    "courseRequirements": [
+                        {
+                            "connective": "AND",
+                            "courses": [
+                                {
+                                    "name": "CHEM",
+                                    "id": 141
+                                },
+                                {
+                                    "name": "CHEM",
+                                    "id": 123
+                                }
+                            ],
+                            "courseRequirements": []
+                        }
+                    ]
+                },
+                {
+                    "connective": "OR",
+                    "courses": [
+                        {
+                            "name": "MATH",
+                            "id": 101
+                        },
+                        {
+                            "name": "MATH",
+                            "id": 121
+                        }
+                    ],
+                    "courseRequirements": []
+                }
+            ]
+        }
+    },
+    {
+        "name": "Oceanography and Physics",
+        "abbreviation": "Oceanography and Physics",
+        "courseRequirement": {
+            "connective": "AND",
+            "courses": [],
+            "courseRequirements": [
+                {
+                    "connective": "OR",
+                    "courses": [
+                        {
+                            "name": "PHYS",
+                            "id": 108
+                        }
+                    ],
+                    "courseRequirements": [
+                        {
+                            "connective": "AND",
+                            "courses": [
+                                {
+                                    "name": "PHYS",
+                                    "id": 118
+                                },
+                                {
+                                    "name": "PHYS",
+                                    "id": 119
+                                }
+                            ],
+                            "courseRequirements": []
+                        },
+                        {
+                            "connective": "AND",
+                            "courses": [
+                                {
+                                    "name": "PHYS",
+                                    "id": 158
+                                },
+                                {
+                                    "name": "PHYS",
+                                    "id": 159
+                                }
+                            ],
+                            "courseRequirements": []
+                        }
+                    ]
+                },
+                {
+                    "connective": "OR",
+                    "courses": [
+                        {
+                            "name": "MATH",
+                            "id": 101
+                        },
+                        {
+                            "name": "MATH",
+                            "id": 121
+                        }
+                    ],
+                    "courseRequirements": []
+                }
+            ]
+        }
+    }
+]
